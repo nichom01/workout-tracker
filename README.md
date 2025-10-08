@@ -2,6 +2,15 @@
 
 A sleek and intuitive iOS app built with SwiftUI for tracking your fitness journey. Monitor your workouts, track progress, and visualize your gains over time.
 
+## Screenshots
+
+<div style="display: flex; justify-content: space-between;">
+    <img src="screenshots/login.png" width="200" alt="Login Screen">
+    <img src="screenshots/home.png" width="200" alt="Home Screen">
+    <img src="screenshots/workouts.png" width="200" alt="Workouts Screen">
+    <img src="screenshots/stats.png" width="200" alt="Statistics Screen">
+    <img src="screenshots/settings.png" width="200" alt="Settings Screen">
+</div>
 
 ## Features
 
@@ -27,16 +36,7 @@ A sleek and intuitive iOS app built with SwiftUI for tracking your fitness journ
 - Personal workout history tracking
 - Easy sign-out functionality
 
-## Screenshots
-
-<div style="display: flex; justify-content: space-between;">
-    <img src="screenshots/login.png" width="200" alt="Login Screen">
-    <img src="screenshots/home.png" width="200" alt="Home Screen">
-    <img src="screenshots/workouts.png" width="200" alt="Workouts Screen">
-    <img src="screenshots/stats.png" width="200" alt="Statistics Screen">
-    <img src="screenshots/settings.png" width="200" alt="Settings Screen">
-</div>
-
+  
 ## Technical Details
 
 ### Built With
