@@ -2,7 +2,6 @@
 
 A sleek and intuitive iOS app built with SwiftUI for tracking your fitness journey. Monitor your workouts, track progress, and visualize your gains over time.
 
-![App Icon](assets/app-icon.png)
 
 ## Features
 
