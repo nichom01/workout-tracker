@@ -35,6 +35,7 @@ A sleek and intuitive iOS app built with SwiftUI for tracking your fitness journ
     <img src="screenshots/home.png" width="200" alt="Home Screen">
     <img src="screenshots/workouts.png" width="200" alt="Workouts Screen">
     <img src="screenshots/stats.png" width="200" alt="Statistics Screen">
+    <img src="screenshots/settings.png" width="200" alt="Settings Screen">
 </div>
 
 ## Technical Details
